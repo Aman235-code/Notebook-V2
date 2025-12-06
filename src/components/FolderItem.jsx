@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 import React from "react";
 import { Trash2, Edit, Folder, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
@@ -43,7 +44,7 @@ export default function FolderItem({ folder, data, updateData }) {
       animate={{ opacity: 1, y: 0 }}
       className={`flex items-center justify-between p-2 rounded-md cursor-pointer ${
         selected
-          ? "bg-gray-100 dark:bg-gray-800"
+          ? "bg-gray-100 dark:bg-gray-600"
           : "hover:bg-gray-50 dark:hover:bg-gray-900"
       }`}
       onClick={selectFolder}
