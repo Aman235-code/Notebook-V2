@@ -113,15 +113,15 @@ export default function Editor({ data, updateData }) {
   const saveEnabled = !isTyping && unsaved && !!selectedFile;
 
   return (
-    <main className="flex-1 p-6 overflow-auto">
+    <main className="flex-1 p-6 overflow-auto bg-[#091522]">
       <div className="flex gap-6 h-full">
         {/* Left - files list */}
-        <div className="w-80 border-r dark:border-gray-800 pr-4">
+        <div className="w-80 border-r  dark:border-gray-800 pr-4">
           <div className="flex items-center justify-between mb-3">
-            <div className="text-sm font-medium">Notes</div>
+            <div className="text-md text-white font-medium">Notes</div>
             <button
               onClick={createFile}
-              className="p-1 rounded hover:bg-gray-100 dark:hover:bg-gray-800"
+              className="p-1 text-yellow-200 rounded hover:bg-gray-100 dark:hover:bg-gray-800"
               title="New note"
             >
               <PlusSquare size={18} />
@@ -140,14 +140,14 @@ export default function Editor({ data, updateData }) {
                     selected: { folderId: selectedFolder.id, fileId: f.id },
                   }))
                 }
-                className={`p-2 rounded-md cursor-pointer flex items-start justify-between ${
+                className={`p-2 text-white rounded-md cursor-pointer flex items-start justify-between ${
                   data.selected?.fileId === f.id
-                    ? "bg-gray-100 dark:bg-gray-800"
+                    ? "bg-gray-800 dark:bg-gray-800"
                     : "hover:bg-gray-50 dark:hover:bg-gray-900"
                 }`}
               >
                 <div>
-                  <div className="text-sm font-medium">{f.title}</div>
+                  <div className="text-md text-white font-medium">{f.title}</div>
                   <div className="text-xs text-gray-500 dark:text-gray-400 truncate w-56">
                     {(f.content || "").slice(0, 80)}
                   </div>
@@ -222,12 +222,12 @@ export default function Editor({ data, updateData }) {
           )}
 
           {selectedFile && (
-            <div className="flex flex-col h-[78vh]">
+            <div className="flex flex-col h-[90vh]">
               <div className="flex items-center gap-3 mb-3">
                 <input
                   value={title}
                   onChange={(e) => onTitleChange(e.target.value)}
-                  className="flex-1 text-lg font-semibold bg-transparent border-b border-transparent focus:border-b focus:border-gray-300 dark:focus:border-gray-700 outline-none p-1"
+                  className="flex-1 text-lg text-white font-semibold bg-transparent border-b border-transparent focus:border-b focus:border-gray-300 dark:focus:border-gray-700 outline-none p-1"
                 />
                 <div className="flex items-center gap-2">
                   <button
@@ -255,7 +255,7 @@ export default function Editor({ data, updateData }) {
               <textarea
                 value={content}
                 onChange={(e) => onContentChange(e.target.value)}
-                className="flex-1 w-full p-4 resize-none rounded-md shadow-sm bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 focus:outline-none"
+                className="flex-1 w-full p-4 resize-none rounded-md shadow-sm bg-white dark:bg-gray-900 border text-white border-gray-100 dark:border-gray-800 focus:outline-none"
                 placeholder="Type your note here..."
               />
 

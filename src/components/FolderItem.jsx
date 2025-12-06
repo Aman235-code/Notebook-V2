@@ -1,6 +1,6 @@
 /* eslint-disable no-unused-vars */
 import React from "react";
-import { Trash2, Edit, Folder, ChevronRight } from "lucide-react";
+import { Trash2, Edit, Folder } from "lucide-react";
 import { motion } from "framer-motion";
 
 export default function FolderItem({ folder, data, updateData }) {
