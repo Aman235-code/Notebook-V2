@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* small UI polish */
+/* :root {
+  --pane-bg: #f8fafc;
+  --muted: #6b7280;
+}
+
+.dark {
+  --pane-bg: #0b1220;
+  --muted: #9ca3af;
+} */
+
+
+body {
+  font-family: "Inter", sans-serif;
+  /* background: var(--pane-bg); */
+}
